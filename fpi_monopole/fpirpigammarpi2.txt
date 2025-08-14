@@ -1,0 +1,9 @@
+alpha:  0
+mq: 0.26 be: 0.55
+N: -0.00613619 N_err: 2.61499e-06
+fpi:0.143373 fpi_err:4.59375e-06
+rpig: 0.639786 rpig_err: 3.48431e-05
+rpiria2: 0.465941 rpiria2_err: -0.000235501
+rpiint2: -0.00691831 rpiint2_err: 8.75811e-07
+sum:  0.459022 sum_err: 0.000235503
+
